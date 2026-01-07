@@ -1,0 +1,7 @@
+C:\Projects\AZ-204\5\sb\bin\Release\net9.0\publish\sb.exe
+C:\Projects\AZ-204\5\sb\bin\Release\net9.0\publish\appsettings.Development.json
+C:\Projects\AZ-204\5\sb\bin\Release\net9.0\publish\appsettings.json
+C:\Projects\AZ-204\5\sb\bin\Release\net9.0\publish\sb.dll
+C:\Projects\AZ-204\5\sb\bin\Release\net9.0\publish\sb.deps.json
+C:\Projects\AZ-204\5\sb\bin\Release\net9.0\publish\sb.runtimeconfig.json
+C:\Projects\AZ-204\5\sb\bin\Release\net9.0\publish\sb.pdb
